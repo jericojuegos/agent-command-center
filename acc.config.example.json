@@ -1,0 +1,11 @@
+{
+  "projects": [
+    {
+      "id": "my-project",
+      "name": "My Project",
+      "path": "/absolute/path/to/your/project",
+      "command": "antigravity run",
+      "enabled": true
+    }
+  ]
+}
